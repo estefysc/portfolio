@@ -11,7 +11,7 @@ const { title, description, tech, link, github } = Astro.props;
 const href = link || github;
 ---
 
-<a href={href} target="_blank" rel="noopener noreferrer" class="block border border-border p-6 hover:border-neon transition-colors duration-0 group no-underline">
+<a href={href} target="_blank" rel="noopener noreferrer" class="block border border-border p-6 hover:border-neon hover:bg-dark hover:text-inherit transition-colors duration-0 group no-underline">
   <div class="flex items-start justify-between mb-3">
     <h3 class="text-light font-bold text-lg group-hover:text-neon">
       &gt; {title}
