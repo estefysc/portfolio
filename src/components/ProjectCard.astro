@@ -8,23 +8,20 @@ interface Props {
 }
 
 const { title, description, tech, link, github } = Astro.props;
+const href = link || github;
 ---
 
-<div class="border border-border p-6 hover:border-neon transition-colors duration-0 group">
+<a href={href} target="_blank" rel="noopener noreferrer" class="block border border-border p-6 hover:border-neon transition-colors duration-0 group no-underline">
   <div class="flex items-start justify-between mb-3">
     <h3 class="text-light font-bold text-lg group-hover:text-neon">
       &gt; {title}
     </h3>
     <div class="flex gap-3 text-sm">
       {link && (
-        <a href={link} target="_blank" rel="noopener noreferrer" class="text-gray hover:bg-neon hover:text-dark px-1">
-          [live]
-        </a>
+        <span class="text-gray group-hover:text-neon px-1">[live]</span>
       )}
       {github && (
-        <a href={github} target="_blank" rel="noopener noreferrer" class="text-gray hover:bg-neon hover:text-dark px-1">
-          [src]
-        </a>
+        <span class="text-gray group-hover:text-neon px-1">[src]</span>
       )}
     </div>
   </div>
@@ -36,4 +33,4 @@ const { title, description, tech, link, github } = Astro.props;
       </span>
     ))}
   </div>
-</div>
+</a>
