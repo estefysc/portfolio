@@ -36,9 +36,11 @@
     transition: none;
   }
 
-  a:hover {
-    background-color: var(--color-neon);
-    color: var(--color-dark);
+  @media (hover: hover) {
+    a:hover {
+      background-color: var(--color-neon);
+      color: var(--color-dark);
+    }
   }
 
   /* Hide the default browser disclosure triangle on <details> */
