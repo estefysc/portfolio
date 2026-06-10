@@ -118,8 +118,8 @@ import ProjectCard from '../components/ProjectCard.astro';
     <div class="grid md:grid-cols-2 gap-4">
       <ProjectCard
         title="threat-lens"
-        description="Cybersecurity threat intelligence platform with a microservices architecture. C#/.NET API and event processor, Python data ingestion workers pulling from NVD, AbuseIPDB, and ThreatFox, Kafka (Redpanda) for event streaming, AI-generated threat intelligence briefs using the Claude API, and a React dashboard. Deployed to AWS with Terraform (EC2, ECR, S3, CloudFront) and Caddy reverse proxy with auto-HTTPS."
-        tech={["C#", ".NET", "Python", "React", "PostgreSQL", "Kafka", "Docker", "Terraform", "AWS"]}
+        description="Cybersecurity threat intelligence platform with a microservices architecture. C#/.NET API and event processor, Python data ingestion workers pulling CVE vulnerabilities, malicious IP reports, and malware indicators of compromise, Kafka (Redpanda) for event streaming, AI-generated threat intelligence briefs and a conversational LLM chat interface, and a React dashboard. Deployed to AWS with Terraform (EC2, ECR, S3, CloudFront) and Caddy reverse proxy with auto-HTTPS."
+        tech={["C#", ".NET", "Python", "FastAPI", "React", "PostgreSQL", "pgvector", "Kafka", "Docker", "Terraform", "AWS"]}
         link="https://threatlens.live"
       />
       <ProjectCard
