@@ -64,7 +64,7 @@ import ProjectCard from '../components/ProjectCard.astro';
         {[
           { label: "languages", skills: ["JavaScript", "TypeScript", "Python", "C++", "Rust", "Java", "PHP", "SQL / PL/SQL", "HTML", "CSS", "C#"] },
           { label: "frameworks + tools", skills: ["React", "Next.js", "Astro", "Node.js", "ASP.NET Core", "Entity Framework Core", "Flask", "FastAPI", "SQLAlchemy", "Tailwind CSS", "gRPC / Tonic", "Kafka (Redpanda)", "Docker", "Git", "Linux", "CI/CD"] },
-          { label: "databases", skills: ["PostgreSQL", "Oracle", "SurrealDB", "Vector Databases"] },
+          { label: "databases", skills: ["PostgreSQL", "PostGIS", "Oracle", "SurrealDB", "Vector Databases"] },
           { label: "ml + ai", skills: ["TensorFlow", "PyTorch", "Scikit-learn", "Hugging Face", "AWS Bedrock", "AWS SageMaker"] },
           { label: "agentic coding", skills: ["Claude Code", "Cursor IDE", "ChatGPT", "LangChain", "LangGraph", "RAG", "MCP", "Generative AI"] },
           { label: "cloud + infra", skills: ["AWS (EC2, S3, CloudFront, ECR, Cognito, Lambda)", "Terraform", "Cloudflare", "DevOps", "Agile"] },
@@ -116,6 +116,12 @@ import ProjectCard from '../components/ProjectCard.astro';
   <!-- PROJECTS -->
   <Section id="projects" title="projects">
     <div class="grid md:grid-cols-2 gap-4">
+      <ProjectCard
+        title="know-your-address"
+        description="Civic dashboard for Sarasota County residents. One address in, one page of plain-language cards out: flood zones, evacuation levels, property details, schools, representation, nearby development, and beach conditions. Every card cites its official public data source and the source's own freshness date. Fully bilingual (English/Spanish) with a human-reviewed translation workflow. FastAPI backend on AWS Lambda, React frontend on S3 + CloudFront, PostGIS layer store synced from county and state GIS services, all provisioned with Terraform."
+        tech={["Python", "FastAPI", "React", "TypeScript", "PostGIS", "Terraform", "AWS"]}
+        link="https://knowyouraddress.org"
+      />
       <ProjectCard
         title="threat-lens"
         description="Cybersecurity threat intelligence platform with a microservices architecture. C#/.NET API and event processor, Python data ingestion workers pulling CVE vulnerabilities, malicious IP reports, and malware indicators of compromise, Kafka (Redpanda) for event streaming, AI-generated threat intelligence briefs and a conversational LLM chat interface, and a React dashboard. Deployed to AWS with Terraform (EC2, ECR, S3, CloudFront) and Caddy reverse proxy with auto-HTTPS."
