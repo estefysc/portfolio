@@ -21,10 +21,7 @@ import ProjectCard from '../components/ProjectCard.astro';
         <p class="text-gray text-lg md:text-xl max-w-2xl mb-8">
           Software engineer building systems, web applications,
           contributing to open source, and exploring machine learning
-          and AI. From conventional programming to agentic coding,
-          from full-stack web apps to <span class="whitespace-nowrap">low-level C++,</span>
-          <br />
-          <span class="text-neon">I like understanding how things work under the hood.</span>
+          and AI.
         </p>
         <div class="flex gap-4 text-sm">
           <a href="#projects" class="border border-neon text-neon px-4 py-2 hover:bg-neon hover:text-dark uppercase tracking-wider">
@@ -66,7 +63,7 @@ import ProjectCard from '../components/ProjectCard.astro';
           { label: "frameworks + tools", skills: ["React", "Next.js", "Astro", "Node.js", "ASP.NET Core", "Entity Framework Core", "Flask", "FastAPI", "SQLAlchemy", "Tailwind CSS", "gRPC / Tonic", "Kafka (Redpanda)", "Docker", "Git", "Linux", "CI/CD"] },
           { label: "databases", skills: ["PostgreSQL", "PostGIS", "Oracle", "SurrealDB", "Vector Databases"] },
           { label: "ml + ai", skills: ["TensorFlow", "PyTorch", "Scikit-learn", "Hugging Face", "AWS Bedrock", "AWS SageMaker"] },
-          { label: "agentic coding", skills: ["Claude Code", "Cursor IDE", "ChatGPT", "LangChain", "LangGraph", "RAG", "MCP", "Generative AI"] },
+          { label: "agentic coding", skills: ["Claude Code", "Cursor IDE", "ChatGPT", "LangChain", "LangGraph", "RAG", "MCP", "Generative AI", "Software Factory"] },
           { label: "cloud + infra", skills: ["AWS (EC2, S3, CloudFront, ECR, Cognito, Lambda)", "Terraform", "Cloudflare", "DevOps", "Agile"] },
         ].map((category) => (
           <details name="skills" class="mb-4 border border-border hover:border-neon group">
@@ -123,11 +120,29 @@ import ProjectCard from '../components/ProjectCard.astro';
         link="https://knowyouraddress.org"
       />
       <ProjectCard
+        title="sarasota-development-map"
+        description="County-wide map of what is proposed, approved, and under construction in Sarasota County, with the hearing dates that let a resident still weigh in."
+        tech={["Astro", "React", "TypeScript", "MapLibre", "PostGIS", "Playwright", "Terraform", "AWS"]}
+        link="https://sarasotadevelopmentmap.org"
+      />
+      <ProjectCard
         title="threat-lens"
         description="Cybersecurity threat intelligence platform with a microservices architecture. C#/.NET API and event processor, Python data ingestion workers pulling CVE vulnerabilities, malicious IP reports, and malware indicators of compromise, Kafka (Redpanda) for event streaming, AI-generated threat intelligence briefs and a conversational LLM chat interface, and a React dashboard. Deployed to AWS with Terraform (EC2, ECR, S3, CloudFront) and Caddy reverse proxy with auto-HTTPS."
         tech={["C#", ".NET", "Python", "FastAPI", "React", "PostgreSQL", "pgvector", "Kafka", "Docker", "Terraform", "AWS"]}
         link="https://threatlens.live"
       />
+      <ProjectCard
+        title="this-portfolio"
+        description="The site you're looking at. Brutalist design, minimal JavaScript, built with Astro and Tailwind CSS, deployed on Cloudflare Pages."
+        tech={["Astro", "Tailwind CSS", "Cloudflare Pages"]}
+        github="https://github.com/estefysc/portfolio"
+      />
+    </div>
+  </Section>
+
+  <!-- OPEN SOURCE CONTRIBUTIONS -->
+  <Section id="open-source" title="open source contributions">
+    <div class="grid md:grid-cols-2 gap-4">
       <ProjectCard
         title="ladybird-browser"
         description="Open-source contributor to Ladybird, a web browser building a modern engine from scratch. Implemented web API features (Badging API, Clear-Site-Data, Battery Status API), fixed browser engine bugs affecting CSP compliance, and contributed specification improvements to the WHATWG standards body. Navigated a 100,000+ line C++ codebase."
@@ -139,18 +154,6 @@ import ProjectCard from '../components/ProjectCard.astro';
         description="Open-source contributor to AvoRed, a headless CMS built in Rust. Implemented a full-stack locale settings feature, developed backend APIs using Rust and gRPC, built type-safe frontend components with React and TypeScript, and designed database schema migrations with SurrealDB."
         tech={["Rust", "gRPC", "React", "TypeScript", "SurrealDB"]}
         github="https://github.com/avored/avored-rust-cms"
-      />
-      <ProjectCard
-        title="lottery-analyzer"
-        description="A web application for analyzing lottery data and patterns. Built as a full-stack project exploring data processing and visualization."
-        tech={["Next.js", "Tailwind CSS", "Python", "FastAPI", "PostgreSQL", "Docker"]}
-        link="https://lotteryanalyzer.dev/"
-      />
-      <ProjectCard
-        title="this-portfolio"
-        description="The site you're looking at. Brutalist design, minimal JavaScript, built with Astro and Tailwind CSS, deployed on Cloudflare Pages."
-        tech={["Astro", "Tailwind CSS", "Cloudflare Pages"]}
-        github="https://github.com/estefysc/portfolio"
       />
     </div>
   </Section>
@@ -298,11 +301,6 @@ import ProjectCard from '../components/ProjectCard.astro';
   <!-- CONTACT -->
   <Section id="contact" title="contact">
     <div class="max-w-xl">
-      <p class="text-gray mb-6">
-        &gt; Want to work together?
-        <br />
-        &gt; Reach me through any of these channels:
-      </p>
       <div class="space-y-2 text-sm">
         <div class="border border-border p-3 hover:border-neon">
           <a href="mailto:hello@estefania.me" class="text-neon hover:bg-neon hover:text-dark px-1">
